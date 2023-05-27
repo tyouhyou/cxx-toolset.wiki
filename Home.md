@@ -1,4 +1,4 @@
-Some header-only utilities for c++ here.
+Some handy header-only utilities. Hope they are helpful in your C++ programming
 
 * [[Logger|Logger]]
 
