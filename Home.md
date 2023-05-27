@@ -1,5 +1,7 @@
 Some header-only utilities for c++ here.
 
-* [[Logger|Logger for c-plus-plus]]
+* [[Logger|Logger]]
 
-* [[Stopwatch]]
+* [[Stopwatch|Stopwatch]]
+
+* [[Decorator|Decorator]]
