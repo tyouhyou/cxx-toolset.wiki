@@ -1,8 +1,6 @@
-# Logging utilities
+# cxxlog.hpp
 
-## cxxlog.hpp
-
-### TL;NR
+## TL;NR
 
 It is easy to write log in "stream style", to any specified log file(s) or std::cerr by including this header file.
 
@@ -32,7 +30,7 @@ _**Support**_
 
 c++11 and above.
 
-### Introduction
+## Introduction
 
 There have 3 groups of macros for logging.
 
@@ -81,7 +79,7 @@ IE << "output to standard error.";
 
 The max line limit apply to DL/IL/WL/EL and DF/IF/WF/EF groups only. It has no effect on DE/IE/WE/EE macros.
 
-### Log levels
+## Log levels
 
 There have four levels defined.
 
@@ -100,7 +98,7 @@ If no `LOG_LEVEL` is defined, the default value will be taken into effect. When 
 
 ---
 
-### wild char support on windows
+## wild char support on windows
 
 By defining '''_WLOGGER''' macro, wild char (std::wstring) is used with the loggers.
 
@@ -112,7 +110,7 @@ Just do not use \_WLOGGER on linux.
 
 ---
 
-## clog.h
+# clog.h
 
 A simple logging utility for using with c or c++ before 11.
 
