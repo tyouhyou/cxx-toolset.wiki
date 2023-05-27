@@ -73,7 +73,7 @@ DE/IE/WE/EE group allows you write logs to std::cerr.
 IE << "output to standard error.";
 ```
 
-### Max lines in one log file
+## Max lines in one log file
 
 ```SET_LOG_MAX_SIZE(line_number);``` can specify the max lines in one log file. If the max number has reached, the first line will be removed and the new one be appended to the end of the file. Set to [0] or just not call this function means no max limit. It may cause problem when file goes big. Take care.
 
