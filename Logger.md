@@ -50,7 +50,7 @@ While INFO/WARN logs do not have such information.
 And, std::endl will be add to the end of the line automatically.
 ```
 
-DL/IL/WL/EL should be used with SET_LOG_FILE(), which set the log file path for outputting text. The "L" after D/I/W/E means they are "locked" when writting file. If thread safe is a concern, use this group macro.
+DL/IL/WL/EL output log to specified file, which by default is "log.txt". use SET_LOG_FILE() to change the default one when needed. The "L" after D/I/W/E means they are "locked" when writting file. If thread safe is a concern, use this group of macroes.
 
 DF/IF/WF/EF has nothing to do with the log file set by SET_LOG_FILE(). The "F" after D/I/W/F stand for "file". That is they write text to the file passed as parameter.
 
